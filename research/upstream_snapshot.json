@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+    "nameWithOwner": "facebookresearch/sam3",
+    "stargazerCount": 9257,
+    "updatedAt": "2026-04-27T14:40:26Z",
+    "url": "https://github.com/facebookresearch/sam3"
+  },
+  "issues": [
+    {
+      "number": 535,
+      "title": "The recognition effect based on text_prompt is poor",
+      "url": "https://github.com/facebookresearch/sam3/issues/535"
+    },
+    {
+      "number": 534,
+      "title": "SAM3.1. size assert error during compile",
+      "url": "https://github.com/facebookresearch/sam3/issues/534"
+    },
+    {
+      "number": 532,
+      "title": "SAM3.1 multiplex propagation fails on Windows RTX 5080 with \u201cNo available kernel\u201d",
+      "url": "https://github.com/facebookresearch/sam3/issues/532"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 533,
+      "title": "Fix reconditioned masks being overwritten during memory encoding",
+      "url": "https://github.com/facebookresearch/sam3/pull/533"
+    },
+    {
+      "number": 529,
+      "title": "Fix visualize_formatted_frame_output save/output_dir/scenario_name support",
+      "url": "https://github.com/facebookresearch/sam3/pull/529"
+    },
+    {
+      "number": 527,
+      "title": "\u9002\u914dmmgp",
+      "url": "https://github.com/facebookresearch/sam3/pull/527"
+    }
+  ]
+}
